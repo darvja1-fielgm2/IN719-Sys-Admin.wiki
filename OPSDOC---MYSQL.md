@@ -1,0 +1,1 @@
+Here you'll find the skeleton for a MYSQL page.
