@@ -1,9 +1,9 @@
 # Greg Field
 
 ***
-Slack: @fielgm2
+**Slack:** @fielgm2
 
 # Jared Darvill-Jackson
 
 ***
-Slack: darvja1
+**Slack:** darvja1
