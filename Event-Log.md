@@ -1,1 +1,1 @@
-2/03/2016 - Installed Active Directory Domain Services.
+2/03/2016 - Installed Active Directory Domain Services. Required system reboot.
