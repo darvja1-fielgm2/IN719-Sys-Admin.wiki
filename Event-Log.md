@@ -1,3 +1,5 @@
-2/03/2016 - Installed Active Directory Domain Services. Required system reboot.
+2/03/2016 - Installed Active Directory Domain Services. Required system reboot
 <br>6/03/2016 - Installed Debian Package Manager on mgmt and storage
-<br>18/03/2016 - Correctly configured DNS nameserver on app. Also setup all machines as puppets
+<br>18/03/2016 - Correctly configured DNS nameserver on app
+<br>20/03/2016 - Puppet and PuppetMaster configured correctly
+<br>23/03/2016 - Configured puppet module for mysql to db
