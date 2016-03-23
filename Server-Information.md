@@ -12,7 +12,7 @@ Puppet<br>
 ## db
 **OS:** Debian GNU/Linux<br>
 Puppet<br>
-
+mysql
 ***
 ## mgmt
 **OS:** Debian GNU/Linux<br>
