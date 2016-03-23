@@ -11,7 +11,7 @@ Puppet<br>
 ***
 ## db
 **OS:** Debian GNU/Linux<br>
-**Puppet**<br>
+Puppet<br>
 
 ***
 ## mgmt
@@ -21,4 +21,4 @@ Puppet<br>
 ***
 ## storage
 **OS:** Debian GNU/Linux<br>
-**Puppet**<br>
+Puppet<br>
