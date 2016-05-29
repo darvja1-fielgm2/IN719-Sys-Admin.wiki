@@ -14,3 +14,4 @@
   <li>[Team Information](https://github.com/darvja1-fielgm2/IN719-Sys-Admin/wiki/Team-Information)</li>
  </li>
 </ul>
+[Server Information](https://github.com/darvja1-fielgm2/IN719-Sys-Admin/wiki/Server-Information)
