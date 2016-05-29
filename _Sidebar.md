@@ -7,3 +7,4 @@
 [Event Log](https://github.com/darvja1-fielgm2/IN719-Sys-Admin/wiki/Event-Log)<br>
 [OPSDOC](https://github.com/darvja1-fielgm2/IN719-Sys-Admin/wiki/OPSDOC)<br>
 [Team Information](https://github.com/darvja1-fielgm2/IN719-Sys-Admin/wiki/Team-Information)<br>
+[Puppet](https://github.com/darvja1-fielgm2/IN719-Sys-Admin/wiki/Puppet)<br>
