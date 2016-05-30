@@ -1,0 +1,3 @@
+# NRPE - Nagios Remote Plugin Executor
+
+The purpose of NRPE is to allow Nagios to monitor services and physical data on machines that it is not directly running on. Nagios currently runs on our mgmt server - and while all hosts can ping eachother - it is currently difficult for mgmt to access protected information of the other hosts such as free disk space. This is where NRPE comes in. It allows the user to remotely execute plugins on machines running nrpe, and returns that information to the Nagios service. This powerful tool is essential to our configuration, as it allows machine metrics to be monitored from a central server.
