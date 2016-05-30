@@ -6,7 +6,7 @@ We have 5 machines that are running different configurations and serve different
 [db](https://github.com/darvja1-fielgm2/IN719-Sys-Admin/wiki/db) - db.micro-agents.net - 10.25.1.85<br>
 [storage](https://github.com/darvja1-fielgm2/IN719-Sys-Admin/wiki/storage) - storage.micro-agents.net - 10.25.1.84<br>
 
-All of our machines run the Puppet client, while mgmt acts as our PuppetMaster. Through Puppet we can configure the machines to include different Puppet modules, however, all machines are running NRPE and NTP.
+All of our machines run the [Puppet](https://github.com/darvja1-fielgm2/IN719-Sys-Admin/wiki/Server-Information) client, while mgmt acts as our PuppetMaster. Through Puppet we can configure the machines to include different Puppet modules, however, all machines are running NRPE and NTP.
 
 The Debian and Ubuntu machines (all exc. ad) have vim, mc, sudo, and bacula-file modules installed and managed via the PuppetMaster.
 
