@@ -9,3 +9,5 @@ We have 5 machines that are running different configurations and serve different
 All of our machines run the Puppet client, while mgmt acts as our PuppetMaster. Through Puppet we can configure the machines to include different Puppet modules, however, all machines are running NRPE and NTP.
 
 The Debian and Ubuntu machines (all exc. ad) have vim, mc, sudo, and bacula-file modules installed and managed via the PuppetMaster.
+
+List of installed modules and config files [here.](https://github.com/darvja1-fielgm2/IN719-Sys-Admin/tree/master/modules)
